@@ -7,7 +7,7 @@ Helps AI assistants fetch content from bot-protected websites. Uses Scrapling (p
 
 > Optimized for low-volume retrieval of documentation and reference materials. Not designed for high-volume scraping or data harvesting.
 
-**Requirements**: Python 3.10+, [uv](https://github.com/astral-sh/uv)
+**Requirements**: Python 3.12+, [uv](https://github.com/astral-sh/uv)
 
 ## Claude Code Skill
 
