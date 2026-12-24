@@ -38,6 +38,7 @@ dependencies = [
 [project.urls]
 "Homepage" = "https://github.com/cyberchitta/scrapling-fetch-mcp"
 "Bug Tracker" = "https://github.com/cyberchitta/scrapling-fetch-mcp/issues"
+"Changelog" = "https://github.com/cyberchitta/scrapling-fetch-mcp/blob/main/CHANGELOG.md"
 
 [project.scripts]
 scrapling-fetch-mcp = "scrapling_fetch_mcp.mcp:run_server"
