@@ -23,6 +23,10 @@ Versions before 0.3.0 are not recorded here.
   - `soupsieve>=4.1.6`: fifteen, four of them high. Five have public CVE records
     (CVE-2026-126189 to CVE-2026-126193); the rest are only in the project's own
     advisory list
+  - `starlette>=1.11.2`: four, one of them high (CVE-2026-152758,
+    CVE-2026-155725, CVE-2026-155940 and CVE-2026-156195)
+  - `python-multipart>=0.0.36`: three (CVE-2026-149228, CVE-2026-154331 and
+    CVE-2026-154999)
   - `opentelemetry-api>=1.45.2`, a new minimum for an indirect dependency:
     CVE-2026-114603 and CVE-2026-126360
 
