@@ -25,6 +25,7 @@ dependencies = [
     # Indirect dependencies (security constraints)
     "anyio>=4.14.2",
     "cryptography>=50.0.0",
+    "httpx2>=2.18.0",
     "idna>=3.15",
     "opentelemetry-api>=1.45.2",
     "protego>=0.6.2",

@@ -29,6 +29,8 @@ Versions before 0.3.0 are not recorded here.
     CVE-2026-154999)
   - `opentelemetry-api>=1.45.2`, a new minimum for an indirect dependency:
     CVE-2026-114603 and CVE-2026-126360
+  - `httpx2>=2.18.0`, a new minimum for an indirect dependency: CVE-2026-132651,
+    CVE-2026-140868 and CVE-2026-142020
 
 ### Behavior
 
