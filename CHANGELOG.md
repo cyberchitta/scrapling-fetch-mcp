@@ -20,8 +20,9 @@ Versions before 0.3.0 are not recorded here.
     CVE-2026-115563, CVE-2026-116684, CVE-2026-116685 and CVE-2026-116686)
   - `lxml>=6.1.0`: CVE-2026-41066, high. Scrapling 0.5.4 itself needs 6.2.0 or
     later, so installs get at least that
-  - `soupsieve>=4.0.1`: six, two of them high (CVE-2026-126189 to
-    CVE-2026-126193, and GHSA-x25m-vx33-v837)
+  - `soupsieve>=4.1.6`: fifteen, four of them high. Five have public CVE records
+    (CVE-2026-126189 to CVE-2026-126193); the rest are only in the project's own
+    advisory list
   - `opentelemetry-api>=1.45.2`, a new minimum for an indirect dependency:
     CVE-2026-114603 and CVE-2026-126360
 
