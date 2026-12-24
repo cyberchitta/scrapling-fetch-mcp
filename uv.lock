@@ -1140,7 +1140,7 @@ fetchers = [
 
 [[package]]
 name = "scrapling-fetch-mcp"
-version = "0.2.6"
+version = "0.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "anyio" },
