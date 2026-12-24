@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What it does
 
-scrapling-fetch-mcp is an MCP server that helps AI assistants fetch web content from bot-protected sites. It exposes two tools (`s_fetch_page`, `s_fetch_pattern`) via FastMCP over stdio, using Scrapling (patchright + playwright + curl-cffi) to bypass anti-automation measures and returning HTML or Markdown.
+scrapling-fetch-mcp is an MCP server that helps AI assistants fetch web content from bot-protected sites. It exposes two tools (`s_fetch_page`, `s_fetch_pattern`) via `MCPServer` (mcp 2.x) over stdio, using Scrapling (patchright + playwright + curl-cffi) to bypass anti-automation measures and returning HTML or Markdown.
 
 It also ships as a Claude Code skill with a `/s-fetch` slash command that invokes scrapling directly via Bash. The skill requires the MCP server to be installed first.
 
@@ -39,7 +39,7 @@ Install: clone the repo and copy `skills/s-fetch` into `~/.claude/skills/` (see 
 
 ## Architecture
 
-Request flow: `mcp.py` (FastMCP tool definitions) → `_fetcher.py` (content pipeline) → `_scrapling.py` (Scrapling dispatch) → returns `html_content`.
+Request flow: `mcp.py` (`MCPServer` tool definitions) → `_fetcher.py` (content pipeline) → `_scrapling.py` (Scrapling dispatch) → returns `html_content`.
 
 **`_scrapling.py`** — sole integration point with Scrapling. Maps the three fetch modes:
 - `basic` — `AsyncFetcher.get` with stealthy headers (fastest, ~1-2s)

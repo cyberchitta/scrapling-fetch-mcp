@@ -30,12 +30,16 @@ To upgrade the tool to the latest commit on `main`:
 
 ```bash
 uv tool upgrade scrapling-fetch-mcp
-"$(uv tool dir)/scrapling-fetch-mcp/bin/scrapling" install
+"$(uv tool dir)/scrapling-fetch-mcp/bin/scrapling" install --force
 ```
 
 The second line matters: a new Scrapling release can need newer browser
 binaries, and without them `stealth` and `max-stealth` fail with
-`Executable doesn't exist`.
+`Executable doesn't exist`. Without `--force`, Scrapling can report that
+everything is already installed and skip the download.
+
+If the tool was installed on Python 3.10 or 3.11, add `--python 3.12` to
+the upgrade command: 0.3.0 needs Python 3.12 or later.
 
 The skill files (`SKILL.md`, `references/`) don't auto-update — re-run
 the `cp -r` from the README's install section to refresh them.

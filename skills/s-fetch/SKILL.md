@@ -16,7 +16,7 @@ If the bash command below fails because `scrapling-fetch-mcp` isn't
 installed (e.g. `No such file or directory` for the `bin/python3`
 path), follow `references/install.md` once before proceeding. If it
 fails with `Executable doesn't exist` (browser binaries out of date
-after an upgrade), run only step 2 of that file.
+after an upgrade), run only step 2 of that file, with `--force` added.
 
 ## Arguments
 
